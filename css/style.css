@@ -1,0 +1,15 @@
+h1 {
+    text-shadow: 5px 5px 5px rgb(224, 21, 21);
+}
+p{
+    font-style: italic;
+    letter-spacing: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif
+}
+
+#p1, #p3 {
+    font-weight: bold;
+}
+.ppp{
+    rotate: deg;
+}
